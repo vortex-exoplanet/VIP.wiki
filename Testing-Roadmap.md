@@ -1,4 +1,3 @@
-# Testing
 
 > meeting from 19 July 2018
 
@@ -13,13 +12,21 @@ Test loading, injecting, algos, SNR map generation *at the same time* with the f
 - create S/N map
 - run detection + verify position with injection (~ brightest pixel)
 
+for:
+
+- ADI
+- ASDI (4D cubes, more than 2 wavelengths)
+    - public cubes from the datacenter?
+    - without a companion
+    - < 10Mb (resampled)
+
 ### 2. Low-level image processing
 
-- [ ] image/cube shifting, rotation, ...
-- [ ] image filtering
-- [ ] image fitting
+- [ ] image/cube shifting, rotation, sampling (temporal/up/down, 2D/3D)
+- [ ] image filtering (use known cases)
+- [ ] image fitting (2D distribution of PSF)
 
-### 3. High-level image processing
+### 3. High-level image processing (HCI specific)
 
 - [x] Re-centering
 - [ ] Bad frames
