@@ -14,8 +14,8 @@ Test loading, injecting, algos, SNR map generation *at the same time* with the f
 
 for:
 
-- ADI
-- ASDI (4D cubes, more than 2 wavelengths)
+- [x] ADI
+- [ ] ASDI (4D cubes, more than 2 wavelengths)
     - public cubes from the datacenter?
     - without a companion
     - < 10Mb (resampled)
