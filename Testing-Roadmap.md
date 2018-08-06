@@ -23,13 +23,13 @@ for:
 ### 2. Low-level image processing
 
 - [ ] image/cube shifting, rotation, sampling (temporal/up/down, 2D/3D)
-- [ ] image filtering (use known cases)
-- [ ] image fitting (2D distribution of PSF)
+- [ ] image filtering (use known cases, `var/filters.py`)
+- [ ] image fitting (2D distribution of PSF, `var/fit_2d.py`)
 
 ### 3. High-level image processing (HCI specific)
 
-- [x] Re-centering
-- [ ] Bad frames
+- [x] Re-centering (`preproc/recentering.py`)
+- [ ] Bad frames (`preproc/badframes.py`)
 - [ ] pixel resampling
 
 ### 4. ROC Curves
